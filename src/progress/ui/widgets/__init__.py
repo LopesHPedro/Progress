@@ -1,0 +1,1 @@
+"""Widgets reutilizáveis GTK 4."""

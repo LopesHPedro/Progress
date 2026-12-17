@@ -1,0 +1,1 @@
+"""Camada de casos de uso e serviços transacionais."""

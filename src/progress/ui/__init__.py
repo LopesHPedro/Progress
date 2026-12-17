@@ -1,0 +1,1 @@
+"""Camada de interface gráfica GTK 4."""

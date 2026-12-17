@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Progress
+GenericName=Rotina e Evolução Pessoal
+Comment=Acompanhamento offline de rotina, estudos, treinos, notas e evolução
+Exec=progress
+Icon=progress
+Terminal=false
+Categories=Utility;Education;Office;
+StartupNotify=true
+StartupWMClass=dev.progress.Routine
